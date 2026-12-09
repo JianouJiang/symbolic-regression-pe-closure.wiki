@@ -1,0 +1,1 @@
+J. Jiang & B. Rosic, *Physics of Fluids* **38**, 095140 (2026) · [doi:10.1063/5.0347368](https://doi.org/10.1063/5.0347368) · [Code](https://github.com/JianouJiang/symbolic-regression-pe-closure) · [Report an issue](https://github.com/JianouJiang/symbolic-regression-pe-closure/issues) · MIT Licence
