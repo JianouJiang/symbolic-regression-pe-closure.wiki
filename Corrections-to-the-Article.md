@@ -15,7 +15,7 @@ Script: [`couette_check.py`](https://github.com/JianouJiang/symbolic-regression-
 
 ## 2. Range of the dissipation result
 
-The **88–95 %** reduction in dissipation-prediction RMSE holds over **$5<y^+<80$**. Over the whole inner-layer domain the reduction is **53–64 %**, because below $y^+=5$ the PySR expression approaches the wall quadratically rather than cubically (40–47 % for $1<y^+\le5$). M16 gives 87–96 % over the whole domain and is the better choice for dissipation below $y^+=5$.
+The **88–95 %** reduction in dissipation-prediction RMSE holds over **$5\lt y^+\lt 80$**. Over the whole inner-layer domain the reduction is **53–64 %**, because below $y^+=5$ the PySR expression approaches the wall quadratically rather than cubically (40–47 % for $1\lt y^+\le5$). M16 gives 87–96 % over the whole domain and is the better choice for dissipation below $y^+=5$.
 
 Script: [`dissipation_by_region.py`](https://github.com/JianouJiang/symbolic-regression-pe-closure/blob/master/corrections/dissipation_by_region.py)
 

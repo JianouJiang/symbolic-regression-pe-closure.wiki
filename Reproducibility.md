@@ -4,7 +4,7 @@ The compact records in the repository already contain **every number quoted in t
 
 ## 1. Stage the public datasets
 
-The datasets are **not redistributed**. Each expected path and its SHA-256 digest are recorded in [`records/manifest/profile_manifest_freeze.json`](https://github.com/JianouJiang/symbolic-regression-pe-closure/blob/master/records/manifest/profile_manifest_freeze.json); the originating research groups are credited and cited in the article.
+The datasets are **not redistributed**. Each expected path and its SHA-256 digest are recorded in [`records/manifest/profile_manifest_freeze.json`](https://github.com/JianouJiang/symbolic-regression-pe-closure/blob/master/records/manifest/profile_manifest_freeze.json)\  the originating research groups are credited and cited in the article.
 
 | Path | Contents |
 |---|---|

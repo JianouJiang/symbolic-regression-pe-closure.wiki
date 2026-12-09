@@ -11,9 +11,9 @@ Both printed formulas were evaluated on the same materialised profiles, point ma
 - M16 won only **1 of 19** paired comparisons, in both $R^2$ and RMSE.
 - Median of source-family median $\Delta R^2 = R^2_{\mathrm{M16}} - R^2_{\mathrm{PySR}}$: **−0.0043843**.
 - Median of source-family median relative RMSE change: **+17.759 %** (M16 worse).
-- M16 lost every paired comparison in the UPM channel, KTH ZPG boundary-layer and El Khoury pipe families; it won the single Yao high-$Re$ pipe profile.
+- M16 lost every paired comparison in the UPM channel, KTH ZPG boundary-layer and El Khoury pipe families\  it won the single Yao high-$Re$ pipe profile.
 
-The exact cubic exponent is therefore reported as M16's analytical advantage, not used to hide its finite-domain predictive loss. This comparison adjudicates the two printed coefficient sets; it does not claim that every possible cubic recalibration is inferior.
+The exact cubic exponent is therefore reported as M16's analytical advantage, not used to hide its finite-domain predictive loss. This comparison adjudicates the two printed coefficient sets\  it does not claim that every possible cubic recalibration is inferior.
 
 ## Records
 

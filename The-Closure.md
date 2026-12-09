@@ -3,7 +3,7 @@
 ## Recommended expression
 
 $$
-F_{\mathrm{PySR}}(y^+)=\frac{\tanh(0.128\,y^+)}{\tanh(0.053\,y^+-0.620)+5.78/y^+}
+F_{\mathrm{PySR}}(y^+)=\frac{\tanh(0.128\ y^+)}{\tanh(0.053\ y^+-0.620)+5.78/y^+}
 $$
 
 $F(y^+)$ approximates the turbulent-kinetic-energy production-to-dissipation ratio $P/\varepsilon$ as a function of the inner-scaled wall distance $y^+$.
@@ -11,7 +11,7 @@ $F(y^+)$ approximates the turbulent-kinetic-energy production-to-dissipation rat
 ### Domain
 
 $$
-1<y^+\le\min(150,\;0.3\,Re_\tau)
+1\lt y^+\le\min(150,\ 0.3\ Re_\tau)
 $$
 
 for **incompressible, smooth-wall, pressure-driven** flows. Use `valid_domain(yplus, re_tau)` to build this mask.
@@ -29,7 +29,7 @@ $$
 | **PySR** | 1 | 0.128 | 0.053 | 0.620 | 5.78 | Recommended predictive closure |
 | **M16** | 2 | 0.111 | 0.052 | 0.443 | 2.888 | Physics-constrained asymptotic benchmark |
 
-**Wall behaviour.** M16's squared numerator enforces the exact kinematic **cubic** wall exponent, $P/\varepsilon\sim(y^+)^3$ as $y^+\to0$. The PySR expression approaches the wall **quadratically**. Over the finite domain the PySR form is the better predictor (see [[Formula Selection]]); below $y^+=5$, M16 is the better choice for dissipation (see [[Corrections to the Article]]).
+**Wall behaviour.** M16's squared numerator enforces the exact kinematic **cubic** wall exponent, $P/\varepsilon\sim(y^+)^3$ as $y^+\to0$. The PySR expression approaches the wall **quadratically**. Over the finite domain the PySR form is the better predictor (see [[Formula Selection]])\  below $y^+=5$, M16 is the better choice for dissipation (see [[Corrections to the Article]]).
 
 ## How to use it
 

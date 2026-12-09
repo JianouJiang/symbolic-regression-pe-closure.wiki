@@ -25,7 +25,7 @@ This reproduces the paper's nominal-$Re_\tau=550$ channel dissipation diagnostic
 python3 examples/quickstart.py --data /path/to/LM_Channel_0550_RSTE_k_prof.dat
 ```
 
-A download failure or checksum mismatch stops the example with an error; it never substitutes synthetic data.
+A download failure or checksum mismatch stops the example with an error\  it never substitutes synthetic data.
 
 ## 3. Use the closure in your own code
 
@@ -53,7 +53,7 @@ F_m16 = f_m16(yplus[mask])           # asymptotic benchmark
 2. An a-priori dissipation estimate $\varepsilon=P_{\mathrm{DNS}}/F(y^+)$ compared with DNS dissipation and with $\varepsilon=P_{\mathrm{DNS}}$.
 3. RMSE and $R^2$ on identical native DNS points for every model.
 
-> **Note.** This Lee–Moser profile belongs to the **training family**. It illustrates how to use the fixed formulas; it is not independent validation, and production is taken from DNS rather than from a coupled RANS solve.
+> **Note.** This Lee–Moser profile belongs to the **training family**. It illustrates how to use the fixed formulas\  it is not independent validation, and production is taken from DNS rather than from a coupled RANS solve.
 
 ## Data credit
 

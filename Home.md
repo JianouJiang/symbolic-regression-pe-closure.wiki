@@ -14,8 +14,8 @@ Welcome to the wiki for **"Combining symbolic regression and turbulence physics 
 A compact, symbolic-regression-derived formula for the turbulent-kinetic-energy **production-to-dissipation ratio** $P/\varepsilon$ as a function of wall distance $y^+$, valid across channel, pipe and boundary-layer flows in the inner layer.
 
 $$
-F_{\mathrm{PySR}}(y^+)=\frac{\tanh(0.128\,y^+)}{\tanh(0.053\,y^+-0.620)+5.78/y^+},
-\qquad 1<y^+\le\min(150,\;0.3\,Re_\tau)
+F_{\mathrm{PySR}}(y^+)=\frac{\tanh(0.128\ y^+)}{\tanh(0.053\ y^+-0.620)+5.78/y^+},
+\qquad 1\lt y^+\le\min(150,\ 0.3\ Re_\tau)
 $$
 
 ## Start here
@@ -35,8 +35,8 @@ $$
 
 ## Key results at a glance
 
-- $P/\varepsilon$ collapses onto the same inner-layer curve across **channel, pipe and zero-pressure-gradient boundary-layer** flows; the closure reproduces it without refitting.
-- Used as $\varepsilon = P/F(y^+)$, it reduces dissipation-prediction RMSE by **88–95 % over $5<y^+<80$** relative to the equilibrium assumption $P=\varepsilon$ (53–64 % over the whole inner-layer domain — see [[Corrections to the Article]]).
+- $P/\varepsilon$ collapses onto the same inner-layer curve across **channel, pipe and zero-pressure-gradient boundary-layer** flows\  the closure reproduces it without refitting.
+- Used as $\varepsilon = P/F(y^+)$, it reduces dissipation-prediction RMSE by **88–95 % over $5\lt y^+\lt 80$** relative to the equilibrium assumption $P=\varepsilon$ (53–64 % over the whole inner-layer domain — see [[Corrections to the Article]]).
 - It also describes **plane Couette flow** ($R^2 = 0.97$–$0.99$, corrected result).
 - Accuracy deteriorates under **strong adverse pressure gradients**, and it is **not an outer-wake model**.
 
